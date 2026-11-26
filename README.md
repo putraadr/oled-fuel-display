@@ -13,7 +13,7 @@ requires a 3-wire model fuel sender (potentiometer style / voltage divider / sto
 
 ### Pengkabelan (Wiring) HOWTO
 
-- A0 -> sender middle pin (purple wire from sender to behind gauge)
+- A0 -> sender middle pin (pink wire from sender to behind gauge)
 - 5V -> sender yellow wire
 - GND -> sender green pin
 - VIN -> +12v from 7.5A Gauge fuse
